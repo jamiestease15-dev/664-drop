@@ -1,0 +1,19 @@
+Now you have the file:
+
+DOWNLOAD IT:
+Tap that link above — it will open the file
+Tap Share button (box with arrow at bottom of your screenshot)
+Tap Save to Files > Save to On My iPhone
+
+Then go back to GitHub screen you are on, tap Choose Files
+Tap Browse > Find index.html you just saved
+Select it — it will upload
+Scroll down, tap green Commit changes
+
+After that, your store file will be inside the repo.
+
+Then final step to make it LIVE:
+Tap More > Settings > Pages
+Branch: main / (root) > Save
+
+Do the download + Choose Files now — show me after you hit Commit changes.
